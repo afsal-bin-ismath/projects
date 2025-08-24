@@ -1,0 +1,9 @@
+[
+  {
+    "id": "e1",
+    "studentId": "s1",
+    "courseId": "c1",
+    "status": "enrolled",
+    "createdAt": "2025-01-12T10:00:00Z"
+  }
+]

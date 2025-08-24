@@ -1,0 +1,9 @@
+[
+  {
+    "id": "r1",
+    "title": "Syllabus PDF",
+    "url": "https://example.com/syllabus.pdf",
+    "courseId": "c1",
+    "createdAt": "2025-01-12T10:00:00Z"
+  }
+]
